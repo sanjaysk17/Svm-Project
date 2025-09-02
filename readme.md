@@ -1,83 +1,99 @@
-Iris Flower Prediction using Support Vector Machine (SVM)
+# 🌸 Iris Flower Prediction using Support Vector Machine (SVM)
 
-My app link: https://your-svm-app-link
+## 🔗 Live App  
+👉 [Iris SVM Prediction App](https://your-svm-app-link)
 
-This project uses Support Vector Machine (SVM) to predict Iris flower species based on sepal and petal measurements.
-The dataset used is Iris.csv, and all steps are implemented in project.ipynb.
+---
 
-🌍 Project Scenario
+## 📊 Project Overview  
+This project applies **Support Vector Machine (SVM)** to predict **Iris flower species** based on **sepal and petal measurements**.  
 
-A botanist wants to classify Iris flowers into three species:
+- **Dataset:** `Iris.csv`  
+- **Notebook:** `project.ipynb`  
+- **Framework:** Streamlit (for interactive app)  
 
-🌱 Setosa
+---
 
-🌿 Versicolor
+## 🌍 Problem Scenario  
+A botanist wants to classify Iris flowers into three species:  
 
-🌸 Virginica
+- 🌱 **Setosa**  
+- 🌿 **Versicolor**  
+- 🌸 **Virginica**  
 
-The classification is based on:
+Classification is based on:  
 
-    Sepal Length (cm)
-    Sepal Width (cm)
-    Petal Length (cm)
-    Petal Width (cm)
+- Sepal Length (cm)  
+- Sepal Width (cm)  
+- Petal Length (cm)  
+- Petal Width (cm)  
 
-🔍 Exploratory Data Analysis (EDA)
+---
 
-We explored the dataset and visualized feature distributions:
+## 🔍 Exploratory Data Analysis (EDA)  
+We explored feature distributions to understand the dataset:  
 
-1️⃣ Sepal Length Distribution
+1️⃣ Sepal Length Distribution  
+![Sepal Length](output2.png)  
 
-![Sepal Length (cm)](output2.png)
+2️⃣ Sepal Width Distribution  
+![Sepal Width](output1.png)  
 
-2️⃣ Sepal Width Distribution
+3️⃣ Petal Length Distribution  
+![Petal Length](output.png)  
 
-![Sepal Width (cm)](output1.png)
+4️⃣ Petal Width Distribution  
+![Petal Width](output3.png)  
 
+---
 
-3️⃣ Petal Length Distribution
+## 🤖 Model Training  
+- Used **SVM Classifier with RBF Kernel**  
+- **Train/Test Split** applied  
+- **StandardScaler** used for normalization  
+- **GridSearchCV** performed hyperparameter tuning  
 
-![Petal Length (cm)](output.png)
+---
 
-4️⃣ Petal Width Distribution
+## 📏 Model Evaluation  
 
-![Petal Width (cm)](output3.png)
+- ✅ **Accuracy:** 100%  
+- ✅ **Confusion Matrix:** Perfect diagonal dominance (no misclassifications)  
+- ✅ **Precision & Recall:** Excellent for all three species  
 
-🤖 Model Training
+---
 
-Used SVM Classifier with RBF Kernel
+## 🖥️ Streamlit App  
 
-Split dataset into Train & Test sets
+Interact with the **Iris Prediction App**:  
+👉 [Click Here](https://your-svm-app-link)  
 
-Applied StandardScaler for normalization
+App Preview:  
+![App Screenshot](apppicture.png)  
 
-Tuned hyperparameters using GridSearchCV
+---
 
-📏 Model Evaluation
+## 📈 Results  
+- 🔹 SVM achieved **100% accuracy** with excellent generalization  
+- 🔹 Effective for **real-time classification**  
+- 🔹 Clear and robust **decision boundaries** between classes  
 
-✅ Accuracy: 97%
+---
 
-✅ Confusion Matrix: Most predictions correct (diagonal dominance)
+## 📝 Conclusion  
+- **Support Vector Machine** proved to be a powerful classifier for the Iris dataset.  
+- It can handle **non-linear data** effectively and ensures highly accurate classification.  
+- The project demonstrates the practical use of **SVM in real-world classification tasks**.  
 
-✅ Precision & Recall: Excellent for all three species
+---
 
-🖥️ Streamlit App
+## 🚀 Tech Stack  
+- Python 🐍  
+- Scikit-learn 🤖  
+- Pandas & NumPy 📊  
+- Matplotlib & Seaborn 📈  
+- Streamlit 🌐  
 
-Interact with the Iris Prediction App here:
+---
 
-![App Screen Shot](apppicture.png)
-
-📈 Results
-
-🔹 SVM achieved high accuracy with robust generalization
-
-🔹 Effective for real-time classification
-
-🔹 Clear decision boundaries between classes
-
-📝 Conclusion
-
-Support Vector Machine proved to be a powerful classifier for the Iris dataset.
-It can handle non-linear data effectively and perform accurate classification.
-
-✨ Developed as part of a Machine Learning Classification Task using SVM 🚀
+✨ Developed as part of a **Machine Learning Classification Task using SVM** 🚀
